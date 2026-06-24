@@ -7,5 +7,4 @@
 - 💬 Ask me about What do I do and What exactly I am afraid of to be honest
 - 📫 How to reach me: You can reach me through my protfolio: https://adityakatyal.online or Here is my mail: adityakatyal45678@gmail.com
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: I can explain systems and architectures, build them but still didn't landed any tech related job
-
+- ⚡ Fun fact: I can explain systems and architectures, build them but still didn't landed any tech related job yet
